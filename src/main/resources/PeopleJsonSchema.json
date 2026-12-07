@@ -11,8 +11,6 @@
         "properties": {
           "type": "object",
           "properties": {
-            "created": { "type": "string", "format": "date-time" },
-            "edited": { "type": "string", "format": "date-time" },
             "name": { "type": "string" },
             "gender": { "type": "string" },
             "skin_color": { "type": "string" },
@@ -25,16 +23,14 @@
             "url": { "type": "string", "format": "uri" }
           },
           "required": [
-            "created", "edited", "name", "gender", "skin_color", "hair_color",
+            "name", "gender", "skin_color", "hair_color",
             "height", "eye_color", "mass", "homeworld", "birth_year", "url"
           ]
         },
-        "_id": { "type": "string" },
         "description": { "type": "string" },
-        "uid": { "type": "string" },
-        "__v": { "type": "integer" }
+        "uid": { "type": "string" }
       },
-      "required": ["properties", "_id", "description", "uid", "__v"]
+      "required": ["properties", "description", "uid"]
     },
     "apiVersion": {
       "type": "string"
